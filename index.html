@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yatay V.C. | Club de Vóley - Oficial</title>
+
+    <!-- Carga de fuentes Oswald (Titulares) e Inter (Cuerpo) desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Carga de Bootstrap CSS (ÚNICO framework de estilo) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        xintegrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Estilos Personalizados (Integrados en el HTML) -->
+    <link rel="stylesheet" href="./css/landing.css">
+
+    <link rel="icon" type="imagen/png" href="./img/LOGO-removebg-preview.png">
+</head>
+
+<body class="bg-dark-custom">
+
+    <!-- NAV BAR (Barra de Navegación Estilizada) -->
+    <header class="navbar-blur fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid container-xl">
+
+                <!-- Logo/Marca -->
+                <a class="navbar-brand text-light font-oswald fs-4 fw-bold text-uppercase d-flex align-items-center"
+                    href="#inicio">
+                    <!-- SOLUCIÓN: Se añadió la clase "navbar-logo" a la imagen para aplicar el estilo CSS -->
+                    <!-- IMPORTANTE: Reemplaza el 'src' con la ruta a tu logo. Ej: "./img/LOGO.png" -->
+                    <img src="./img/LOGO-removebg-preview.png" alt="logo Yatay" class="navbar-logo me-2">
+                    <span class="d-none d-sm-inline">Yatay <span class="text-neon">V.C.</span></span>
+                </a>
+
+                <!-- Toggler para Móviles -->
+                <button class="navbar-toggler border-neon p-2" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon">
+                        <svg class="text-neon" style="width: 24px; height: 24px;" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </span>
+                </button>
+
+                <!-- Enlaces de Navegación -->
+                <div class="collapse navbar-collapse justify-content-lg-end" id="navbarNavDropdown">
+                    <ul class="navbar-nav text-center text-lg-start align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#categorias" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Categorías
+                            </a>
+                            <ul class="dropdown-menu shadow-lg rounded-3">
+                                <li><a class="dropdown-item" href="#iniciacion">Iniciación (6-12)</a></li>
+                                <li><a class="dropdown-item" href="#juvenil">Juvenil (13-18)</a></li>
+                                <li><a class="dropdown-item" href="#elite">Mayores & Elite (+18)</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#noticias">Noticias</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Más
+                            </a>
+                            <ul class="dropdown-menu shadow-lg rounded-3">
+                                <li><a class="dropdown-item" href="#">Historia del Club</a></li>
+                                <li><a class="dropdown-item" href="#">Torneos y Calendario</a></li>
+                                <li><a class="dropdown-item" href="#patrocinadores">Patrocinadores</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item d-lg-none my-2">
+                            <hr class="text-neon">
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link btn-neon-fill mx-lg-2" href="#">Tienda</a>
+                        </li>
+
+                        <li class="nav-item d-none d-lg-block">
+                            <a class="nav-link btn-neon-outline ms-2" href="#contacto">Contacto</a>
+                        </li>
+
+                        <li class="nav-item d-lg-none">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main style="padding-top: 70px;">
+        <!-- SECCIÓN HERO (Principal) -->
+        <section id="inicio" class="py-5 py-md-5 bg-dark-custom position-relative overflow-hidden">
+            <div class="position-absolute w-100 h-100 opacity-25"
+                style="background: repeating-linear-gradient(45deg, var(--green-dark), var(--green-dark) 10px, transparent 10px, transparent 20px);">
+            </div>
+
+            <div class="container container-xl text-center position-relative z-1 p-5">
+                <p class="fs-5 text-neon text-uppercase fw-bold mb-4">#SomosYatay</p>
+
+                <h1 class="hero-title font-oswald text-light text-uppercase fw-bolder mb-4">
+                    SOMOS YATAY <span class="text-neon">SOMOS FAMILIA</span>
+                </h1>
+
+                <p class="mt-4 fs-5 text-light-subtle mx-auto mb-5" style="max-width: 800px;">
+                    Llevamos el espíritu del vóley a cada punto. Entrenamiento de alto rendimiento y la mejor comunidad
+                    deportiva de la región.
+                </p>
+
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <a href="#contacto" class="btn btn-primary-neon shadow-lg">
+                        INSCRIBIRME AHORA
+                    </a>
+                    <a href="#noticias" class="btn btn-outline-neon">
+                        Últimas Noticias
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DESTACADOS / ESTADÍSTICAS -->
+        <section class="py-5 bg-green-dark-custom">
+            <div class="container container-xl">
+                <div class="row row-cols-2 row-cols-md-4 g-4 text-center">
+                    <div class="col">
+                        <div class="p-4 rounded-3 border-bottom border-neon border-5 bg-dark-primary shadow-sm h-100">
+                            <p class="fs-1 font-oswald text-neon mb-1">18+</p>
+                            <h3 class="h6 text-uppercase text-light-subtle fw-medium">Años de Historia</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-4 rounded-3 border-bottom border-neon border-5 bg-dark-primary shadow-sm h-100">
+                            <p class="fs-1 font-oswald text-neon mb-1">450+</p>
+                            <h3 class="h6 text-uppercase text-light-subtle fw-medium">Partidos Jugados</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-4 rounded-3 border-bottom border-neon border-5 bg-dark-primary shadow-sm h-100">
+                            <p class="fs-1 font-oswald text-neon mb-1">10</p>
+                            <h3 class="h6 text-uppercase text-light-subtle fw-medium">Copas Regionales</h3>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="p-4 rounded-3 border-bottom border-neon border-5 bg-dark-primary shadow-sm h-100">
+                            <p class="fs-1 font-oswald text-neon mb-1">120+</p>
+                            <h3 class="h6 text-uppercase text-light-subtle fw-medium">Miembros Activos</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NUESTRAS CATEGORÍAS -->
+        <section id="categorias" class="py-5 py-md-5 bg-dark-custom">
+            <div class="container container-xl">
+                <h2 class="display-5 font-oswald text-center text-uppercase text-light mb-5">
+                    Descubre nuestras <span class="text-neon">categorías</span>
+                </h2>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <div class="col">
+                        <div id="iniciacion"
+                            class="card bg-dark-custom border-neon shadow-lg rounded-4 overflow-hidden h-100">
+                            <div class="card-img-top bg-green-dark-custom d-flex align-items-center justify-content-center text-neon fs-3 font-oswald"
+                                style="height: 150px;">
+                                <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M15.182 15.182a4.5 4.5 0 0 1-6.364 0M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75Zm4.5 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75Z" />
+                                </svg>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h4 font-oswald text-neon mb-2">Iniciación (6-12 años)</h3>
+                                <p class="card-text text-light-subtle">
+                                    Aprendizaje lúdico de los fundamentos del vóley. Fomentamos la coordinación y el
+                                    trabajo en equipo en un ambiente seguro y divertido.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div id="juvenil"
+                            class="card bg-dark-custom border-neon shadow-lg rounded-4 overflow-hidden h-100">
+                            <div class="card-img-top bg-green-dark-custom d-flex align-items-center justify-content-center text-neon fs-3 font-oswald"
+                                style="height: 150px;">
+                                <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="m15.75 10.5 4.72-4.72a.75.75 0 0 1 1.28.53v11.38a.75.75 0 0 1-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 0 0 2.25-2.25v-9A2.25 2.25 0 0 0 13.5 5.25h-9A2.25 2.25 0 0 0 2.25 7.5v9A2.25 2.25 0 0 0 4.5 18.75Z" />
+                                </svg>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h4 font-oswald text-neon mb-2">Juvenil (13-18 años)</h3>
+                                <p class="card-text text-light-subtle">
+                                    Desarrollo de tácticas avanzadas y competencia. Preparación física intensa enfocada
+                                    en la proyección deportiva individual.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div id="elite"
+                            class="card bg-dark-custom border-neon shadow-lg rounded-4 overflow-hidden h-100">
+                            <div class="card-img-top bg-green-dark-custom d-flex align-items-center justify-content-center text-neon fs-3 font-oswald"
+                                style="height: 150px;">
+                                <svg class="category-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M16.5 18.75h-9a9 9 0 1 1 9 0Z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M12.375 15.375a3 3 0 1 1-4.75-4.75 3 3 0 0 1 4.75 4.75Z" />
+                                </svg>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h4 font-oswald text-neon mb-2">Mayores & Elite (+18)</h3>
+                                <p class="card-text text-light-subtle">
+                                    Equipos de competencia a nivel nacional. Máximo rendimiento, enfoque en estrategia y
+                                    preparación de alto nivel.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN LLAMADA A LA ACCIÓN (UNIRSE) -->
+        <section class="py-5 bg-neon">
+            <div class="container container-md text-center p-4">
+                <h2 class="display-5 font-oswald text-uppercase fw-bolder mb-3 text-dark-primary">
+                    ¿Listo para <span class="text-light">saltar a la cancha</span>?
+                </h2>
+                <p class="fs-5 text-dark mb-4">
+                    No importa tu nivel, en Yatay V.C. te ayudamos a alcanzar tu máximo potencial. Contáctanos para
+                    probar una clase.
+                </p>
+                <a href="#contacto"
+                    class="btn btn-outline-dark btn-lg font-oswald text-uppercase rounded-pill shadow-lg"
+                    style="letter-spacing: 1px;">
+                    CONTÁCTANOS
+                </a>
+            </div>
+        </section>
+
+        <!-- SECCIÓN NOTICIAS DESTACADAS -->
+        <section id="noticias" class="py-5 py-md-5 bg-dark-custom">
+            <div class="container container-xl">
+                <h2 class="display-5 font-oswald text-center text-uppercase text-light mb-5">
+                    Últimas <span class="text-neon">noticias</span>
+                </h2>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div
+                            class="p-4 bg-green-dark-custom rounded-3 shadow-lg border-start border-neon border-5 h-100">
+                            <p class="text-sm text-light-subtle mb-2">12 de Octubre, 2025</p>
+                            <h3 class="h5 font-oswald text-uppercase text-light mb-3 hover-neon transition"
+                                style="cursor: pointer;">
+                                Yatay V.C. clasifica a las finales nacionales
+                            </h3>
+                            <p class="text-light-subtle text-sm">
+                                Tras una temporada invicta, nuestro equipo mayor aseguró su pase al torneo más
+                                importante del año. ¡Vamos por la copa!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div
+                            class="p-4 bg-green-dark-custom rounded-3 shadow-lg border-start border-neon border-5 h-100">
+                            <p class="text-sm text-light-subtle mb-2">28 de Septiembre, 2025</p>
+                            <h3 class="h5 font-oswald text-uppercase text-light mb-3 hover-neon transition"
+                                style="cursor: pointer;">
+                                Se abre la inscripción para la categoría infantil
+                            </h3>
+                            <p class="text-light-subtle text-sm">
+                                Damos la bienvenida a los futuros campeones. Inscripciones abiertas para niños y niñas
+                                de 6 a 12 años.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div
+                            class="p-4 bg-green-dark-custom rounded-3 shadow-lg border-start border-neon border-5 h-100">
+                            <p class="text-sm text-light-subtle mb-2">15 de Septiembre, 2025</p>
+                            <h3 class="h5 font-oswald text-uppercase text-light mb-3 hover-neon transition"
+                                style="cursor: pointer;">
+                                Entrevista exclusiva con nuestro capitán
+                            </h3>
+                            <p class="text-light-subtle text-sm">
+                                Conoce la mentalidad y el compromiso de nuestro líder en la cancha, Juan Pérez, antes de
+                                los playoffs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PATROCINADORES -->
+        <section id="patrocinadores" class="py-5 bg-green-dark-custom opacity-75">
+            <div class="container container-xl text-center p-4">
+                <h2 class="h3 font-oswald text-uppercase text-light mb-4">
+                    Nuestros <span class="text-neon">Patrocinadores</span>
+                </h2>
+                <div class="d-flex flex-wrap justify-content-center align-items-center gap-5">
+                    <h4 class="font-oswald text-light-subtle hover-neon transition" style="cursor: pointer;">Marca
+                        Deportiva A</h4>
+                    <h4 class="font-oswald text-light-subtle hover-neon transition" style="cursor: pointer;">Bebidas X
+                    </h4>
+                    <h4 class="font-oswald text-light-subtle hover-neon transition" style="cursor: pointer;">Gimnasio
+                        Fit</h4>
+                    <h4 class="font-oswald text-light-subtle hover-neon transition d-none d-sm-block"
+                        style="cursor: pointer;">Empresa Local Z</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark-custom border-top border-neon py-5 text-center">
+
+        <div class="container container-xl">
+
+            <p class="fs-4 font-oswald text-light-subtle mb-3 text-uppercase">YATAY V.C.</p>
+
+
+            <!-- CONTENEDOR DE FILA CLAVE: d-flex y justify-content-center para centrar las columnas en el medio. -->
+            <div class="row justify-content-center text-start">
+
+                <!-- Columna 1: Secciones (Ocupa 3 de 12 espacios) -->
+                <!-- Se ha ajustado el ancho en LG para que las 3 columnas juntas no ocupen todo el ancho y se puedan centrar -->
+                <div class="col-6 col-md-3 col-lg-2 mb-4 mb-lg-0">
+                    <h5 class="font-oswald text-light text-uppercase mb-3">Secciones</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#inicio"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Inicio</a></li>
+                        <li class="mb-2"><a href="#categorias"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Categorías</a></li>
+                        <li class="mb-2"><a href="#noticias"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Noticias</a></li>
+                        <li class="mb-2"><a href="#contacto"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 2: Más (Ocupa 3 de 12 espacios) -->
+                <div class="col-6 col-md-3 col-lg-2 mb-4 mb-lg-0">
+                    <h5 class="font-oswald text-light text-uppercase mb-3">Más</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Historia del
+                                Club</a></li>
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Torneos y
+                                Calendario</a></li>
+                        <li class="mb-2"><a href="#patrocinadores"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Patrocinadores</a>
+                        </li>
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Tienda</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Redes Sociales (Ocupa 3 de 12 espacios) -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h5 class="font-oswald text-light text-uppercase mb-3">Seguinos</h5>
+                    <!-- Contenedor flex para redes sociales centrado a la izquierda -->
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Facebook</a></li>
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Instagram</a></li>
+                        <li class="mb-2"><a href="#"
+                                class="text-light-subtle hover-neon transition text-decoration-none">Twitter</a></li>
+                    </ul>
+                </div>
+
+
+            </div>
+
+            <!-- Separador y Derechos de Autor -->
+            <hr class="border-neon mt-5 mb-3 opacity-25">
+
+            <div class="text-center">
+                <p class="text-light-subtle small opacity-50 mb-0">&copy; 2025 Yatay Vóley Club. Todos los derechos
+                    reservados.</p>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript para la funcionalidad del Menú Móvil y Scroll (Bootstrap Bundle) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,193 @@
+ /* Definición de variables CSS para la paleta de colores */
+ :root {
+     --dark-primary: #1A1A2E;
+     /* Azul Oscuro/Negro (Fondo principal) */
+     --light-primary: #FFFFFF;
+     /* Blanco (Texto principal) */
+     --green-neon: #39FF14;
+     /* Verde Neón (Acento) */
+     --green-dark: #1F4236;
+     /* Verde Oscuro (Secundario) */
+     --font-inter: 'Inter', sans-serif;
+     --font-oswald: 'Oswald', sans-serif;
+ }
+
+ /* Estilo general del cuerpo y tipografía */
+ body {
+     background-color: var(--dark-primary);
+     color: var(--light-primary);
+     font-family: var(--font-inter);
+ }
+
+ /* Títulos y fuentes Oswald */
+ .font-oswald {
+     font-family: var(--font-oswald);
+ }
+
+ .text-neon {
+     color: var(--green-neon) !important;
+ }
+
+ .bg-dark-custom {
+     background-color: var(--dark-primary) !important;
+ }
+
+ .bg-green-dark-custom {
+     background-color: var(--green-dark) !important;
+ }
+
+ .border-neon {
+     border-color: var(--green-neon) !important;
+ }
+
+ /* Utility para texto blanco (usado para reemplazar text-secondary/text-muted en fondos oscuros) */
+ .text-light-subtle {
+     color: rgba(255, 255, 255, 0.75) !important;
+ }
+
+ /* NAV BAR: Transparencia y Blur (Efecto cristal) */
+ .navbar-blur {
+     background-color: rgba(26, 26, 46, 0.9);
+     /* dark-primary con 90% opacidad */
+     backdrop-filter: blur(8px);
+     -webkit-backdrop-filter: blur(8px);
+     /* Para compatibilidad con Safari */
+     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+     border-bottom: 1px solid rgba(57, 255, 20, 0.2);
+ }
+
+ /* SOLUCIÓN: Estilo para la imagen del logo */
+ .navbar-logo {
+     height: 40px;
+     /* Define una altura fija para el logo */
+     width: auto;
+     /* El ancho se ajusta automáticamente para mantener la proporción */
+ }
+
+ /* CORRECCIÓN CRÍTICA: Enlaces de Navegación */
+ .navbar-nav .nav-link {
+     color: var(--light-primary) !important;
+     padding: 0.75rem 1rem !important;
+     margin: 0 0.25rem;
+     border-radius: 0.5rem;
+     transition: all 0.3s ease-in-out;
+     font-weight: 600;
+ }
+
+ /* Efecto Hover: Cambia a Neón sobre fondo oscuro */
+ .navbar-nav .nav-link:hover,
+ .navbar-nav .nav-link.active {
+     color: var(--green-neon) !important;
+     background-color: var(--green-dark);
+ }
+
+ /* Botones de navegación */
+ .btn-neon-outline {
+     color: var(--green-neon) !important;
+     border: 2px solid var(--green-neon);
+     padding: 0.75rem 1.5rem !important;
+     border-radius: 0.5rem;
+ }
+
+ .btn-neon-outline:hover {
+     background-color: var(--green-neon) !important;
+     color: var(--dark-primary) !important;
+ }
+
+ .btn-neon-fill {
+     background-color: var(--green-neon) !important;
+     color: var(--dark-primary) !important;
+     font-weight: 700;
+     padding: 0.75rem 1.5rem !important;
+     border-radius: 0.5rem;
+     box-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
+     transition: all 0.3s;
+ }
+
+ .btn-neon-fill:hover {
+     background-color: #55FF33 !important;
+     box-shadow: 0 0 15px rgba(57, 255, 20, 0.8);
+ }
+
+ /* Dropdown Menu */
+ .dropdown-menu {
+     background-color: var(--dark-primary) !important;
+     border: 2px solid rgba(57, 255, 20, 0.5) !important;
+ }
+
+ .dropdown-item {
+     color: var(--light-primary) !important;
+     transition: background-color 0.3s;
+ }
+
+ .dropdown-item:hover {
+     background-color: var(--green-dark) !important;
+     color: var(--green-neon) !important;
+ }
+
+ /* Estilos en Móvil */
+ @media (max-width: 991.98px) {
+     .navbar-collapse {
+         background-color: rgba(26, 26, 46, 0.95);
+         margin-top: 0.5rem;
+         border-radius: 0.75rem;
+         padding: 1rem 0;
+         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+     }
+ }
+
+ /* Hero Section */
+ .hero-title {
+     font-size: clamp(3rem, 10vw, 7rem);
+     /* Título responsive */
+     line-height: 1.1;
+ }
+
+ /* Botones de Acción Hero */
+ .btn-primary-neon {
+     background-color: var(--green-neon) !important;
+     color: var(--dark-primary) !important;
+     font-family: var(--font-oswald);
+     font-weight: 700;
+     text-transform: uppercase;
+     padding: 0.75rem 2.5rem;
+     border-radius: 0.75rem;
+     box-shadow: 0 4px 10px rgba(57, 255, 20, 0.4);
+     transition: all 0.3s;
+ }
+
+ .btn-primary-neon:hover {
+     background-color: #55FF33 !important;
+     transform: translateY(-2px);
+ }
+
+ .btn-outline-neon {
+     color: var(--light-primary) !important;
+     border: 2px solid var(--green-neon) !important;
+     font-family: var(--font-oswald);
+     font-weight: 700;
+     text-transform: uppercase;
+     padding: 0.75rem 2.5rem;
+     border-radius: 0.75rem;
+     transition: all 0.3s;
+ }
+
+ .btn-outline-neon:hover {
+     background-color: rgba(57, 255, 20, 0.1);
+     transform: translateY(-2px);
+ }
+
+ /* Utilitarios de hover y transiciones */
+ .transition {
+     transition: all 0.3s ease-in-out;
+ }
+
+ .hover-neon:hover {
+     color: var(--green-neon) !important;
+ }
+
+ /* Íconos para tarjetas de categorías */
+ .category-icon {
+     width: 60px;
+     height: 60px;
+ }
