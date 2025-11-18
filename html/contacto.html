@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto | Club Deportivo Yatay</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Oswald:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/landing.css">
+  <link rel="icon" href="../img/LOGO-removebg-preview.png" type="image/png">
+</head>
+<body class="bg-dark-custom page-enter">
+
+  <!-- NAVBAR -->
+  <header class="navbar-blur fixed-top">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid container-xl">
+        <a class="navbar-brand d-flex align-items-center font-oswald text-light" href="../index.html">
+          <img src="../img/LOGO-removebg-preview.png" class="navbar-logo me-2" alt="logo">
+          <span class="d-none d-sm-inline">Yatay <span class="text-neon">V.C.</span></span>
+        </a>
+        <button class="navbar-toggler border-neon p-2" type="button" data-bs-toggle="collapse" data-bs-target="#navMainC">
+          <svg class="text-neon" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-lg-end" id="navMainC">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="../index.html#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#categorias">Categorías</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#noticias">Noticias</a></li>
+            <li class="nav-item"><a class="nav-link" href="./sobrenosotros.html">Sobre Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link btn-neon-fill ms-2" href="./tienda.html">Tienda</a></li>
+            <li class="nav-item"><a class="nav-link btn-outline-neon ms-2 active" href="./contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main style="padding-top:96px;">
+    <!-- HERO -->
+    <section class="py-5 bg-green-dark-custom text-center">
+      <div class="container">
+        <h1 class="font-oswald text-uppercase text-light mb-2">Contacto</h1>
+        <p class="text-light-subtle mx-auto" style="max-width:700px;">Completa el formulario o comunicate por WhatsApp.</p>
+      </div>
+    </section>
+
+    <!-- FORMULARIO y ACCIONES -->
+    <section class="py-5 bg-dark-custom">
+      <div class="container" style="max-width:900px;">
+        <div class="row g-4">
+          <!-- FORM -->
+          <div class="col-md-6">
+            <h3 class="font-oswald text-neon mb-3">Enviar Mensaje</h3>
+            <form id="contactForm" class="p-4 glass">
+              <div class="mb-3">
+                <label class="form-label text-light">Nombre</label>
+                <input id="name" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-light">Email</label>
+                <input id="email" type="email" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label text-light">Mensaje</label>
+                <textarea id="message" rows="5" class="form-control" required></textarea>
+              </div>
+              <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-neon-fill">Enviar (Email)</button>
+                <button type="button" id="sendWhatsapp" class="btn btn-outline-neon">Enviar por WhatsApp</button>
+              </div>
+              <p class="text-light-subtle small mt-3">Si preferís, podés escribirnos directamente por WhatsApp y te respondemos más rápido.</p>
+            </form>
+          </div>
+
+          <!-- CONTACT INFO + MAP -->
+          <div class="col-md-6">
+            <h3 class="font-oswald text-neon mb-3">Contacto Directo</h3>
+            <div class="mb-3">
+              <strong class="text-light-subtle">Instagram:</strong> <a class="text-light" href="https://www.instagram.com/clubdeportivoyatay/" target="_blank">@clubdeportivoyatay</a>
+            </div>
+            <div class="mb-3">
+              <strong class="text-light-subtle">Teléfono:</strong> <a class="text-light" href="tel:+5493863510564">+54 9 3863 51-0564</a>
+            </div>
+            <div class="mb-4">
+              <strong class="text-light-subtle">WhatsApp:</strong> <a class="text-neon" href="https://wa.me/5493863510564?text=Hola%20Yatay%20V.C.%20!%20Quiero%20informaci%C3%B3n%20sobre%20inscripciones." target="_blank">Chatear ahora</a>
+            </div>
+
+            <h5 class="mt-4 text-neon">Ubicación</h5>
+            <p class="text-light-subtle small">Club Deportivo Yatay – Vení a visitarnos</p>
+
+            <!-- MAP EMBED -->
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden border-neon">
+              <iframe src="https://maps.google.com/maps?q=https://maps.app.goo.gl/sbzzHzJSbgtXxXv27&output=embed" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- BACK TO TOP -->
+  <div id="backToTop" title="Volver arriba">↑</div>
+
+  <footer class="bg-dark-custom border-top border-neon py-4 text-center">
+    <div class="container">
+      <p class="text-light-subtle small mb-0">© 2025 Club Deportivo Yatay. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    // Page enter
+    document.addEventListener('DOMContentLoaded', ()=> { 
+      document.body.classList.add('page-enter-active'); 
+      AOS.init({duration:700, once:true}); 
+    });
+
+    // Form submit
+    document.getElementById('contactForm').addEventListener('submit', (e)=>{
+      e.preventDefault();
+      alert('Gracias! Mensaje enviado (simulado). También podés escribir por WhatsApp para respuesta rápida.');
+      e.target.reset();
+    });
+
+    // Send message by WhatsApp
+    document.getElementById('sendWhatsapp').addEventListener('click', ()=>{
+      const name = encodeURIComponent(document.getElementById('name').value || '');
+      const email = encodeURIComponent(document.getElementById('email').value || '');
+      const msg = encodeURIComponent(document.getElementById('message').value || '');
+      const text = `Hola Yatay!%0ANombre: ${name}%0AEmail: ${email}%0AMensaje: ${msg}`;
+      const wa = `https://wa.me/5493863510564?text=${text}`;
+      window.open(wa, '_blank');
+    });
+
+    // Back to top
+    const backBtn = document.getElementById('backToTop');
+    window.addEventListener('scroll', ()=>{
+      if(window.scrollY > 400) backBtn.style.display = 'flex'; else backBtn.style.display = 'none';
+    });
+    backBtn.addEventListener('click', ()=> window.scrollTo({top:0,behavior:'smooth'}));
+  </script>
+
+  <style>
+    #backToTop {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--neon);
+      color: #000;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 0 15px var(--neon);
+      z-index: 1000;
+      transition: transform 0.3s ease;
+    }
+
+    #backToTop:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</body>
+</html>

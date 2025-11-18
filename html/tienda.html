@@ -204,117 +204,116 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        // Productos
-        const products = [
-            { id: 1, name: 'Camiseta Oficial', price: 4500, emoji: '👕', category: 'indumentaria' },
-            { id: 2, name: 'Short Deportivo', price: 3200, emoji: '🩳', category: 'indumentaria' },
-            { id: 3, name: 'Pelota Profesional', price: 8900, emoji: '🏐', category: 'equipamiento' },
-            { id: 4, name: 'Rodilleras Pro', price: 2800, emoji: '🦵', category: 'proteccion' },
-            { id: 5, name: 'Zapatillas Yatay', price: 12500, emoji: '👟', category: 'calzado' },
-            { id: 6, name: 'Mochila Deportiva', price: 5600, emoji: '🎒', category: 'accesorios' },
-            { id: 7, name: 'Botella Térmica', price: 1800, emoji: '🍶', category: 'accesorios' },
-            { id: 8, name: 'Medias Técnicas', price: 950, emoji: '🧦', category: 'indumentaria' },
-            { id: 9, name: 'Gorra Yatay', price: 2100, emoji: '🧢', category: 'accesorios' },
-            { id: 10, name: 'Toalla Premium', price: 2400, emoji: '🏖️', category: 'accesorios' }
-        ];
+/* ==========================
+   PRODUCTOS (usar img/archivo.jpg porque tienda.html está en /html/)
+========================== */
 
-        let cart = [];
-        let currentRotation = 0;
-        const featuredProducts = products.slice(0, 6);
+const products = [
+    { id: 1, name: "Camiseta Titular (Blanca)", price: 21000, image: "img/camiseta_blanca.jpg", category: "remera" },
+    { id: 2, name: "Camiseta Visitante (Negra)", price: 21000, image: "img/camiseta_negra.jpg", category: "remera" },
+    { id: 3, name: "Camiseta Alternativa Blanca", price: 21000, image: "img/camiseta_blanca_alt.jpg", category: "remera" },
+    { id: 4, name: "Musculosa Alternativa", price: 21000, image: "img/musculosa.jpg", category: "musculosa" },
+    { id: 5, name: "Short Oficial Blanco", price: 16000, image: "img/short_blanco.jpg", category: "short" },
+    { id: 6, name: "Buzo de Invierno", price: 30000, image: "img/buzo_invierno.jpg", category: "invierno" },
+    { id: 7, name: "Pantalón de Invierno", price: 30000, image: "img/pantalon_invierno.jpg", category: "invierno" }
+];
 
-        // Crear carrusel 3D
-        function createCarousel() {
-            const carousel = document.getElementById('carousel3d');
-            const angle = 360 / featuredProducts.length;
+/* helper: verifica si la imagen existe (muestra errores en consola) */
+function checkImage(url, id) {
+  const img = new Image();
+  img.onload = () => console.log(`OK: imagen cargada -> ${url}`);
+  img.onerror = () => console.error(`ERROR: no se encontró la imagen para producto id=${id} -> ${url}`);
+  img.src = url;
+}
 
-            featuredProducts.forEach((product, index) => {
-                const item = document.createElement('div');
-                item.className = 'carousel-item-3d';
-                item.style.transform = `rotateY(${angle * index}deg) translateZ(400px)`;
+/* ==========================
+   CARRUSEL 3D
+========================== */
 
-                item.innerHTML = `
-                    <div class="product-img">${product.emoji}</div>
-                    <h3 class="product-title">${product.name}</h3>
-                    <p class="text-light-subtle small">${product.category}</p>
-                    <div class="product-price">$${product.price.toLocaleString()}</div>
-                    <button class="btn-add-cart" onclick="addToCart(${product.id})">
-                        Agregar al Carrito
-                    </button>
-                `;
+let currentRotation = 0;
+const featuredProducts = products;
 
-                carousel.appendChild(item);
-            });
-        }
+function createCarousel() {
+    const carousel = document.getElementById("carousel3d");
+    if (!carousel) { console.warn("No se encontró #carousel3d en el HTML"); return; }
 
-        // Rotar carrusel
-        function rotateCarousel(direction) {
-            const angle = 360 / featuredProducts.length;
-            currentRotation += angle * direction;
-            document.getElementById('carousel3d').style.transform =
-                `rotateY(${currentRotation}deg)`;
-        }
+    const angle = 360 / featuredProducts.length;
+    featuredProducts.forEach((p, i) => {
+        checkImage(p.image, p.id);
 
-        // Crear grid de productos
-        function createProductsGrid() {
-            const grid = document.getElementById('productsGrid');
+        const item = document.createElement("div");
+        item.className = "carousel-item-3d";
+        item.style.transform = `rotateY(${angle * i}deg) translateZ(400px)`;
 
-            products.forEach(product => {
-                const card = document.createElement('div');
-                card.className = 'product-card';
+        item.innerHTML = `
+            <img src="${p.image}" class="product-img" alt="${p.name}">
+            <h3>${p.name}</h3>
+            <p class="text-light-subtle">${p.category}</p>
+            <div class="product-price">$${p.price.toLocaleString()}</div>
+            <button class="btn-add-cart" onclick="addToCart(${p.id})">Agregar al carrito</button>
+        `;
+        carousel.appendChild(item);
+    });
+}
 
-                card.innerHTML = `
-                    <div class="product-img">${product.emoji}</div>
-                    <h3 class="product-title">${product.name}</h3>
-                    <p class="text-light-subtle small text-uppercase">${product.category}</p>
-                    <div class="product-price">$${product.price.toLocaleString()}</div>
-                    <button class="btn-add-cart" onclick="addToCart(${product.id})">
-                        Agregar al Carrito
-                    </button>
-                `;
+function rotateCarousel(dir) {
+    const angle = 360 / featuredProducts.length;
+    currentRotation += angle * dir;
+    const el = document.getElementById("carousel3d");
+    if (el) el.style.transform = `rotateY(${currentRotation}deg)`;
+}
 
-                grid.appendChild(card);
-            });
-        }
+setInterval(() => rotateCarousel(1), 5000);
 
-        // Agregar al carrito
-        function addToCart(productId) {
-            const product = products.find(p => p.id === productId);
-            cart.push(product);
-            updateCartCount();
+/* ==========================
+   GRID
+========================== */
 
-            // Animación de feedback
-            const cartBadge = document.querySelector('.cart-badge');
-            cartBadge.style.animation = 'none';
-            setTimeout(() => {
-                cartBadge.style.animation = 'pulse 2s infinite';
-            }, 10);
-        }
+function createProductsGrid() {
+    const grid = document.getElementById("productsGrid");
+    if (!grid) { console.warn("No se encontró #productsGrid en el HTML"); return; }
 
-        // Actualizar contador del carrito
-        function updateCartCount() {
-            document.getElementById('cartCount').textContent = cart.length;
-        }
+    products.forEach(p => {
+        checkImage(p.image, p.id);
 
-        // Toggle carrito (placeholder)
-        function toggleCart() {
-            if (cart.length === 0) {
-                alert('Tu carrito está vacío. ¡Agrega algunos productos!');
-            } else {
-                const items = cart.map(p => `${p.name} - $${p.price}`).join('\n');
-                const total = cart.reduce((sum, p) => sum + p.price, 0);
-                alert(`Carrito (${cart.length} items):\n\n${items}\n\nTotal: $${total.toLocaleString()}`);
-            }
-        }
+        const card = document.createElement("div");
+        card.className = "product-card";
 
-        // Auto-rotate carrusel
-        setInterval(() => {
-            rotateCarousel(1);
-        }, 5000);
+        card.innerHTML = `
+            <img src="${p.image}" class="product-img" alt="${p.name}">
+            <h3>${p.name}</h3>
+            <p class="text-light-subtle">${p.category.toUpperCase()}</p>
+            <div class="product-price">$${p.price.toLocaleString()}</div>
+            <button class="btn-add-cart" onclick="addToCart(${p.id})">Agregar al carrito</button>
+        `;
 
-        // Inicializar
-        createCarousel();
-        createProductsGrid();
-    </script>
+        grid.appendChild(card);
+    });
+}
+
+/* ==========================
+   CARRITO (SIMPLE)
+========================== */
+
+let cart = [];
+function addToCart(id) {
+    const product = products.find(p => p.id === id);
+    if (!product) return alert("Producto no encontrado");
+    cart.push(product);
+    alert(`Agregado al carrito: ${product.name}`);
+}
+
+/* ==========================
+   INICIALIZAR
+========================== */
+
+document.addEventListener("DOMContentLoaded", () => {
+    createCarousel();
+    createProductsGrid();
+});
+
+</script>
+
 </body>
 
 </html>

@@ -1,193 +1,152 @@
- /* Definición de variables CSS para la paleta de colores */
- :root {
-     --dark-primary: #1A1A2E;
-     /* Azul Oscuro/Negro (Fondo principal) */
-     --light-primary: #FFFFFF;
-     /* Blanco (Texto principal) */
-     --green-neon: #39FF14;
-     /* Verde Neón (Acento) */
-     --green-dark: #1F4236;
-     /* Verde Oscuro (Secundario) */
-     --font-inter: 'Inter', sans-serif;
-     --font-oswald: 'Oswald', sans-serif;
- }
+/* -----------------------------------------------------------
+   VARIABLES GENERALES
+----------------------------------------------------------- */
+:root {
+  --bg: #0a0a0a;
+  --bg-card: #111;
+  --text: #fff;
+  --text-soft: #cfcfcf;
+  --neon: #39FF14;
+  --shadow: 0 0 5px rgba(0,0,0,.8);
+}
 
- /* Estilo general del cuerpo y tipografía */
- body {
-     background-color: var(--dark-primary);
-     color: var(--light-primary);
-     font-family: var(--font-inter);
- }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
 
- /* Títulos y fuentes Oswald */
- .font-oswald {
-     font-family: var(--font-oswald);
- }
+h1, h2, h3, p, span, a {
+  text-shadow: var(--shadow);
+}
 
- .text-neon {
-     color: var(--green-neon) !important;
- }
+/* -----------------------------------------------------------
+   NAVBAR
+----------------------------------------------------------- */
+.navbar-blur {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(57,255,20,.4);
+}
 
- .bg-dark-custom {
-     background-color: var(--dark-primary) !important;
- }
+.nav-link {
+  color: var(--text-soft);
+  font-weight: 600;
+}
 
- .bg-green-dark-custom {
-     background-color: var(--green-dark) !important;
- }
+.nav-link:hover, 
+.nav-link.active {
+  color: var(--neon) !important;
+}
 
- .border-neon {
-     border-color: var(--green-neon) !important;
- }
+.navbar-logo {
+  width: 50px;
+}
 
- /* Utility para texto blanco (usado para reemplazar text-secondary/text-muted en fondos oscuros) */
- .text-light-subtle {
-     color: rgba(255, 255, 255, 0.75) !important;
- }
+/* -----------------------------------------------------------
+   BOTONES
+----------------------------------------------------------- */
+.btn-neon-fill {
+  background: var(--neon);
+  color: black !important;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+}
 
- /* NAV BAR: Transparencia y Blur (Efecto cristal) */
- .navbar-blur {
-     background-color: rgba(26, 26, 46, 0.9);
-     /* dark-primary con 90% opacidad */
-     backdrop-filter: blur(8px);
-     -webkit-backdrop-filter: blur(8px);
-     /* Para compatibilidad con Safari */
-     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
-     border-bottom: 1px solid rgba(57, 255, 20, 0.2);
- }
+.btn-outline-neon {
+  border: 2px solid var(--neon);
+  color: var(--neon);
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 700;
+}
 
- /* SOLUCIÓN: Estilo para la imagen del logo */
- .navbar-logo {
-     height: 40px;
-     /* Define una altura fija para el logo */
-     width: auto;
-     /* El ancho se ajusta automáticamente para mantener la proporción */
- }
+.btn-outline-neon:hover {
+  background: var(--neon);
+  color: black;
+}
 
- /* CORRECCIÓN CRÍTICA: Enlaces de Navegación */
- .navbar-nav .nav-link {
-     color: var(--light-primary) !important;
-     padding: 0.75rem 1rem !important;
-     margin: 0 0.25rem;
-     border-radius: 0.5rem;
-     transition: all 0.3s ease-in-out;
-     font-weight: 600;
- }
+/* -----------------------------------------------------------
+   TARJETAS + CREADORES
+----------------------------------------------------------- */
+.card-creator {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: .3s;
+}
 
- /* Efecto Hover: Cambia a Neón sobre fondo oscuro */
- .navbar-nav .nav-link:hover,
- .navbar-nav .nav-link.active {
-     color: var(--green-neon) !important;
-     background-color: var(--green-dark);
- }
+.card-creator:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px var(--neon);
+}
 
- /* Botones de navegación */
- .btn-neon-outline {
-     color: var(--green-neon) !important;
-     border: 2px solid var(--green-neon);
-     padding: 0.75rem 1.5rem !important;
-     border-radius: 0.5rem;
- }
+.creator-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 100%;
+  border: 3px solid var(--neon);
+}
 
- .btn-neon-outline:hover {
-     background-color: var(--green-neon) !important;
-     color: var(--dark-primary) !important;
- }
+/* -----------------------------------------------------------
+   IMÁGENES
+----------------------------------------------------------- */
+.border-neon {
+  border: 2px solid var(--neon);
+}
 
- .btn-neon-fill {
-     background-color: var(--green-neon) !important;
-     color: var(--dark-primary) !important;
-     font-weight: 700;
-     padding: 0.75rem 1.5rem !important;
-     border-radius: 0.5rem;
-     box-shadow: 0 0 10px rgba(57, 255, 20, 0.6);
-     transition: all 0.3s;
- }
+img {
+  max-width: 100%;
+  height: auto;
+}
 
- .btn-neon-fill:hover {
-     background-color: #55FF33 !important;
-     box-shadow: 0 0 15px rgba(57, 255, 20, 0.8);
- }
+/* -----------------------------------------------------------
+   BOTÓN WHATSAPP – SIEMPRE VISIBLE
+----------------------------------------------------------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: var(--neon);
+  color: #000 !important;
+  width: 55px;
+  height: 55px;
+  border-radius: 100%;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 12px var(--neon);
+  z-index: 9999;
+  text-decoration: none;
+}
 
- /* Dropdown Menu */
- .dropdown-menu {
-     background-color: var(--dark-primary) !important;
-     border: 2px solid rgba(57, 255, 20, 0.5) !important;
- }
+/* -----------------------------------------------------------
+   SECCIONES
+----------------------------------------------------------- */
+.bg-dark-custom {
+  background: #0a0a0a;
+}
 
- .dropdown-item {
-     color: var(--light-primary) !important;
-     transition: background-color 0.3s;
- }
+.bg-green-dark-custom {
+  background: #021b01;
+}
 
- .dropdown-item:hover {
-     background-color: var(--green-dark) !important;
-     color: var(--green-neon) !important;
- }
+.text-neon {
+  color: var(--neon);
+}
 
- /* Estilos en Móvil */
- @media (max-width: 991.98px) {
-     .navbar-collapse {
-         background-color: rgba(26, 26, 46, 0.95);
-         margin-top: 0.5rem;
-         border-radius: 0.75rem;
-         padding: 1rem 0;
-         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
-     }
- }
+.text-outline {
+  text-shadow: var(--shadow);
+}
 
- /* Hero Section */
- .hero-title {
-     font-size: clamp(3rem, 10vw, 7rem);
-     /* Título responsive */
-     line-height: 1.1;
- }
-
- /* Botones de Acción Hero */
- .btn-primary-neon {
-     background-color: var(--green-neon) !important;
-     color: var(--dark-primary) !important;
-     font-family: var(--font-oswald);
-     font-weight: 700;
-     text-transform: uppercase;
-     padding: 0.75rem 2.5rem;
-     border-radius: 0.75rem;
-     box-shadow: 0 4px 10px rgba(57, 255, 20, 0.4);
-     transition: all 0.3s;
- }
-
- .btn-primary-neon:hover {
-     background-color: #55FF33 !important;
-     transform: translateY(-2px);
- }
-
- .btn-outline-neon {
-     color: var(--light-primary) !important;
-     border: 2px solid var(--green-neon) !important;
-     font-family: var(--font-oswald);
-     font-weight: 700;
-     text-transform: uppercase;
-     padding: 0.75rem 2.5rem;
-     border-radius: 0.75rem;
-     transition: all 0.3s;
- }
-
- .btn-outline-neon:hover {
-     background-color: rgba(57, 255, 20, 0.1);
-     transform: translateY(-2px);
- }
-
- /* Utilitarios de hover y transiciones */
- .transition {
-     transition: all 0.3s ease-in-out;
- }
-
- .hover-neon:hover {
-     color: var(--green-neon) !important;
- }
-
- /* Íconos para tarjetas de categorías */
- .category-icon {
-     width: 60px;
-     height: 60px;
- }
+/* -----------------------------------------------------------
+   FOOTER
+----------------------------------------------------------- */
+footer {
+  color: var(--text-soft);
+}
